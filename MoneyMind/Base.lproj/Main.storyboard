@@ -1,0 +1,1350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25098" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="rootNav">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25073"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="rootNavScene">
+            <objects>
+                <navigationController storyboardIdentifier="RootNavigationController" id="rootNav" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="navBarRoot">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="welcomeVC" kind="relationship" relationship="rootViewController" id="segueRootToWelcome"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespRoot" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1200" y="0.0"/>
+        </scene>
+        <!--Welcome View Controller-->
+        <scene sceneID="welcomeScene">
+            <objects>
+                <viewController storyboardIdentifier="WelcomeViewController" id="welcomeVC" customClass="WelcomeViewController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="viewWelcome">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardWelcome">
+                                <rect key="frame" x="24" y="226" width="345" height="400"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="🌱" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="emojiLogo">
+                                        <rect key="frame" x="136.66666666666666" y="24" width="72" height="72"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="72" id="hLogo"/>
+                                            <constraint firstAttribute="width" constant="72" id="wLogo"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="64"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="MoneyMinds" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblTitle">
+                                        <rect key="frame" x="16" y="108" width="313" height="38"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="32"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Financial Survival Game" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblSubtitle">
+                                        <rect key="frame" x="16" y="152" width="313" height="22"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                                        <color key="textColor" red="0.18039215689999999" green="0.49019607840000001" blue="0.1960784314" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Learn smart budgeting, conquer savings goals, and survive real-world financial challenges to become a Money Master!" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblDesc">
+                                        <rect key="frame" x="20" y="186" width="305" height="54"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnGetStarted">
+                                        <rect key="frame" x="24" y="324" width="297" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="hGetStarted"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Get Started ➔">
+                                            <fontDescription key="titleFontDescription" type="boldSystem" pointSize="16"/>
+                                            <color key="baseBackgroundColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="getStartedTapped:" destination="welcomeVC" eventType="touchUpInside" id="actGetStarted"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="btnGetStarted" secondAttribute="bottom" constant="26" id="botBtn"/>
+                                    <constraint firstItem="emojiLogo" firstAttribute="centerX" secondItem="cardWelcome" secondAttribute="centerX" id="cxLogo"/>
+                                    <constraint firstAttribute="height" constant="400" id="hCardWelcome"/>
+                                    <constraint firstItem="btnGetStarted" firstAttribute="leading" secondItem="cardWelcome" secondAttribute="leading" constant="24" id="lBtn"/>
+                                    <constraint firstItem="lblDesc" firstAttribute="leading" secondItem="cardWelcome" secondAttribute="leading" constant="20" id="lDesc"/>
+                                    <constraint firstItem="lblSubtitle" firstAttribute="leading" secondItem="cardWelcome" secondAttribute="leading" constant="16" id="lSubtitle"/>
+                                    <constraint firstItem="lblTitle" firstAttribute="leading" secondItem="cardWelcome" secondAttribute="leading" constant="16" id="lTitle"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnGetStarted" secondAttribute="trailing" constant="24" id="rBtn"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblDesc" secondAttribute="trailing" constant="20" id="rDesc"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblSubtitle" secondAttribute="trailing" constant="16" id="rSubtitle"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblTitle" secondAttribute="trailing" constant="16" id="rTitle"/>
+                                    <constraint firstItem="lblDesc" firstAttribute="top" secondItem="lblSubtitle" secondAttribute="bottom" constant="12" id="topDesc"/>
+                                    <constraint firstItem="emojiLogo" firstAttribute="top" secondItem="cardWelcome" secondAttribute="top" constant="24" id="topLogo"/>
+                                    <constraint firstItem="lblSubtitle" firstAttribute="top" secondItem="lblTitle" secondAttribute="bottom" constant="6" id="topSubtitle"/>
+                                    <constraint firstItem="lblTitle" firstAttribute="top" secondItem="emojiLogo" secondAttribute="bottom" constant="12" id="topTitle"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safeAreaWelcome"/>
+                        <color key="backgroundColor" red="0.96470588235294119" green="0.97254901960784312" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="cardWelcome" firstAttribute="centerY" secondItem="viewWelcome" secondAttribute="centerY" id="cyCard"/>
+                            <constraint firstItem="cardWelcome" firstAttribute="leading" secondItem="safeAreaWelcome" secondAttribute="leading" constant="24" id="lCard"/>
+                            <constraint firstItem="safeAreaWelcome" firstAttribute="trailing" secondItem="cardWelcome" secondAttribute="trailing" constant="24" id="rCard"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="navItemWelcome"/>
+                    <connections>
+                        <outlet property="cardContainerView" destination="cardWelcome" id="outCardWelcome"/>
+                        <outlet property="descriptionLabel" destination="lblDesc" id="outDesc"/>
+                        <outlet property="getStartedButton" destination="btnGetStarted" id="outGetStarted"/>
+                        <outlet property="subtitleLabel" destination="lblSubtitle" id="outSubtitle"/>
+                        <outlet property="titleLabel" destination="lblTitle" id="outTitle"/>
+                        <segue destination="loginVC" kind="show" identifier="showLoginSegue" id="segueWelcomeToLogin"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespWelcome" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-350" y="0.0"/>
+        </scene>
+        <!--Login-->
+        <scene sceneID="loginScene">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="loginVC" customClass="LoginViewController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="viewLogin">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardLogin">
+                                <rect key="frame" x="24" y="206" width="345" height="440"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Welcome Back!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblLoginHeader">
+                                        <rect key="frame" x="20" y="24" width="305" height="29"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sign in to manage your budget and earn XP points." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblLoginSub">
+                                        <rect key="frame" x="20" y="59" width="305" height="33.666666666666657"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtPassword">
+                                        <rect key="frame" x="20" y="174.66666666666669" width="305" height="46"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="46" id="hPassField"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnLogin">
+                                        <rect key="frame" x="20" y="244.66666666666669" width="305" height="48"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="48" id="hLoginBtn"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Sign In">
+                                            <fontDescription key="titleFontDescription" type="boldSystem" pointSize="16"/>
+                                            <color key="baseBackgroundColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="loginButtonTapped:" destination="loginVC" eventType="touchUpInside" id="actLogin"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnDemoLogin">
+                                        <rect key="frame" x="20" y="308.66666666666663" width="305" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="hDemoBtn"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="⚡ Quick Demo Login (Student Mode)">
+                                            <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="14"/>
+                                            <color key="baseForegroundColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="demoLoginButtonTapped:" destination="loginVC" eventType="touchUpInside" id="actDemoLogin"/>
+                                        </connections>
+                                    </button>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" misplaced="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Username or Email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtUsername">
+                                        <rect key="frame" x="8" y="115" width="305" height="46"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="46" id="hUserField"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" autocorrectionType="no"/>
+                                    </textField>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="440" id="hCardLogin"/>
+                                    <constraint firstItem="btnDemoLogin" firstAttribute="leading" secondItem="cardLogin" secondAttribute="leading" constant="20" id="lDemoBtn"/>
+                                    <constraint firstItem="lblLoginHeader" firstAttribute="leading" secondItem="cardLogin" secondAttribute="leading" constant="20" id="lLogHeader"/>
+                                    <constraint firstItem="lblLoginSub" firstAttribute="leading" secondItem="cardLogin" secondAttribute="leading" constant="20" id="lLogSub"/>
+                                    <constraint firstItem="btnLogin" firstAttribute="leading" secondItem="cardLogin" secondAttribute="leading" constant="20" id="lLoginBtn"/>
+                                    <constraint firstItem="txtPassword" firstAttribute="leading" secondItem="cardLogin" secondAttribute="leading" constant="20" id="lPass"/>
+                                    <constraint firstItem="txtUsername" firstAttribute="leading" secondItem="cardLogin" secondAttribute="leading" constant="20" id="lUser"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnDemoLogin" secondAttribute="trailing" constant="20" id="rDemoBtn"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblLoginHeader" secondAttribute="trailing" constant="20" id="rLogHeader"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblLoginSub" secondAttribute="trailing" constant="20" id="rLogSub"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnLogin" secondAttribute="trailing" constant="20" id="rLoginBtn"/>
+                                    <constraint firstAttribute="trailing" secondItem="txtPassword" secondAttribute="trailing" constant="20" id="rPass"/>
+                                    <constraint firstAttribute="trailing" secondItem="txtUsername" secondAttribute="trailing" constant="20" id="rUser"/>
+                                    <constraint firstItem="btnDemoLogin" firstAttribute="top" secondItem="btnLogin" secondAttribute="bottom" constant="16" id="topDemoBtn"/>
+                                    <constraint firstItem="lblLoginHeader" firstAttribute="top" secondItem="cardLogin" secondAttribute="top" constant="24" id="topLogHeader"/>
+                                    <constraint firstItem="lblLoginSub" firstAttribute="top" secondItem="lblLoginHeader" secondAttribute="bottom" constant="6" id="topLogSub"/>
+                                    <constraint firstItem="btnLogin" firstAttribute="top" secondItem="txtPassword" secondAttribute="bottom" constant="24" id="topLoginBtn"/>
+                                    <constraint firstItem="txtPassword" firstAttribute="top" secondItem="txtUsername" secondAttribute="bottom" constant="16" id="topPass"/>
+                                    <constraint firstItem="txtUsername" firstAttribute="top" secondItem="lblLoginSub" secondAttribute="bottom" constant="20" id="topUser"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safeAreaLogin"/>
+                        <color key="backgroundColor" red="0.96470588239999999" green="0.97254901959999995" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="cardLogin" firstAttribute="centerY" secondItem="viewLogin" secondAttribute="centerY" id="cyLoginCard"/>
+                            <constraint firstItem="cardLogin" firstAttribute="leading" secondItem="safeAreaLogin" secondAttribute="leading" constant="24" id="lLoginCard"/>
+                            <constraint firstItem="safeAreaLogin" firstAttribute="trailing" secondItem="cardLogin" secondAttribute="trailing" constant="24" id="rLoginCard"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Login" id="navItemLogin"/>
+                    <connections>
+                        <outlet property="cardContainerView" destination="cardLogin" id="outCardLogin"/>
+                        <outlet property="demoLoginButton" destination="btnDemoLogin" id="outDemoBtn"/>
+                        <outlet property="headerSubtitleLabel" destination="lblLoginSub" id="outLogSub"/>
+                        <outlet property="headerTitleLabel" destination="lblLoginHeader" id="outLogHeader"/>
+                        <outlet property="loginButton" destination="btnLogin" id="outLoginBtn"/>
+                        <outlet property="passwordTextField" destination="txtPassword" id="outPass"/>
+                        <outlet property="usernameTextField" destination="txtUsername" id="outUser"/>
+                        <segue destination="mainTabBarVC" kind="presentation" identifier="loginToMainTabSegue" modalPresentationStyle="fullScreen" id="segueLoginToTab"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespLogin" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="450" y="0.0"/>
+        </scene>
+        <!--Main Tab Bar Controller-->
+        <scene sceneID="tabBarScene">
+            <objects>
+                <tabBarController storyboardIdentifier="MainTabBarController" id="mainTabBarVC" customClass="MainTabBarController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="tabBarElement">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="selectedImageTintColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="navDashboard" kind="relationship" relationship="viewControllers" id="segTab1"/>
+                        <segue destination="navBudget" kind="relationship" relationship="viewControllers" id="segTab2"/>
+                        <segue destination="navSavings" kind="relationship" relationship="viewControllers" id="segTab3"/>
+                        <segue destination="navChallenges" kind="relationship" relationship="viewControllers" id="segTab4"/>
+                        <segue destination="navProfile" kind="relationship" relationship="viewControllers" id="segTab5"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespTab" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1300" y="0.0"/>
+        </scene>
+        <!--Dashboard-->
+        <scene sceneID="dashNavScene">
+            <objects>
+                <navigationController id="navDashboard" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Dashboard" image="house" selectedImage="house.fill" id="tabItemDash"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="navBarDash">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="dashVC" kind="relationship" relationship="rootViewController" id="segDashRoot"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespDashNav" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2300" y="-800"/>
+        </scene>
+        <!--MoneyMinds-->
+        <scene sceneID="dashScene">
+            <objects>
+                <viewController storyboardIdentifier="DashboardViewController" id="dashVC" customClass="DashboardViewController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="viewDash">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="scrollDash">
+                                <rect key="frame" x="0.0" y="113" width="393" height="656"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="contentDash">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="740"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="👋 Welcome back, Student!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblDashWelcome">
+                                                <rect key="frame" x="16" y="16" width="361" height="24"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardBalance">
+                                                <rect key="frame" x="16" y="52" width="361" height="110"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Virtual Balance" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblBalTitle">
+                                                        <rect key="frame" x="16.000000000000007" y="14" width="99.666666666666686" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="₹10,000.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblBalAmount">
+                                                        <rect key="frame" x="16" y="37" width="168" height="36"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total Saved: ₹0.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblSavAmount">
+                                                        <rect key="frame" x="16" y="79" width="329" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="14"/>
+                                                        <color key="textColor" red="0.18039215689999999" green="0.49019607840000001" blue="0.1960784314" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="110" id="hCardBal"/>
+                                                    <constraint firstItem="lblBalAmount" firstAttribute="leading" secondItem="cardBalance" secondAttribute="leading" constant="16" id="lBalA"/>
+                                                    <constraint firstItem="lblBalTitle" firstAttribute="leading" secondItem="cardBalance" secondAttribute="leading" constant="16" id="lBalT"/>
+                                                    <constraint firstItem="lblSavAmount" firstAttribute="leading" secondItem="cardBalance" secondAttribute="leading" constant="16" id="lSavA"/>
+                                                    <constraint firstAttribute="trailing" secondItem="lblSavAmount" secondAttribute="trailing" constant="16" id="rSavA"/>
+                                                    <constraint firstItem="lblBalAmount" firstAttribute="top" secondItem="lblBalTitle" secondAttribute="bottom" constant="6" id="tBalA"/>
+                                                    <constraint firstItem="lblBalTitle" firstAttribute="top" secondItem="cardBalance" secondAttribute="top" constant="14" id="tBalT"/>
+                                                    <constraint firstItem="lblSavAmount" firstAttribute="top" secondItem="lblBalAmount" secondAttribute="bottom" constant="6" id="tSavA"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardGamify">
+                                                <rect key="frame" x="16" y="174" width="361" height="120"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Level 1: Novice Saver" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblLevel">
+                                                        <rect key="frame" x="16" y="14" width="169.66666666666666" height="21"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0 XP Points" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblXP">
+                                                        <rect key="frame" x="258" y="14.999999999999998" width="87" height="19.333333333333329"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                        <color key="textColor" red="0.97647058819999999" green="0.6588235294" blue="0.1450980392" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.10000000000000001" translatesAutoresizingMaskIntoConstraints="NO" id="progressXP">
+                                                        <rect key="frame" x="16" y="52" width="329" height="8"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="8" id="hProg"/>
+                                                        </constraints>
+                                                    </progressView>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="100 XP to Next Level" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblXPDesc">
+                                                        <rect key="frame" x="16" y="74" width="329" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstItem="lblXP" firstAttribute="centerY" secondItem="lblLevel" secondAttribute="centerY" id="cyXP"/>
+                                                    <constraint firstAttribute="height" constant="120" id="hCardGam"/>
+                                                    <constraint firstItem="lblLevel" firstAttribute="leading" secondItem="cardGamify" secondAttribute="leading" constant="16" id="lLev"/>
+                                                    <constraint firstItem="progressXP" firstAttribute="leading" secondItem="cardGamify" secondAttribute="leading" constant="16" id="lProg"/>
+                                                    <constraint firstItem="lblXPDesc" firstAttribute="leading" secondItem="cardGamify" secondAttribute="leading" constant="16" id="lXPD"/>
+                                                    <constraint firstAttribute="trailing" secondItem="progressXP" secondAttribute="trailing" constant="16" id="rProg"/>
+                                                    <constraint firstAttribute="trailing" secondItem="lblXP" secondAttribute="trailing" constant="16" id="rXP"/>
+                                                    <constraint firstAttribute="trailing" secondItem="lblXPDesc" secondAttribute="trailing" constant="16" id="rXPD"/>
+                                                    <constraint firstItem="lblLevel" firstAttribute="top" secondItem="cardGamify" secondAttribute="top" constant="14" id="tLev"/>
+                                                    <constraint firstItem="progressXP" firstAttribute="top" secondItem="lblLevel" secondAttribute="bottom" constant="17" id="tProg"/>
+                                                    <constraint firstItem="lblXPDesc" firstAttribute="top" secondItem="progressXP" secondAttribute="bottom" constant="14" id="tXPD"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardDaily">
+                                                <rect key="frame" x="16" y="306" width="361" height="180"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="⚡ Today's Financial Decision" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblDailyTitle">
+                                                        <rect key="frame" x="16" y="14" width="329" height="21"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="You have ₹2,000 left this month. You want to buy headphones for ₹1,500. What should you do?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblDailyDesc">
+                                                        <rect key="frame" x="16" y="43" width="329" height="33.666666666666657"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnStartChallenge">
+                                                        <rect key="frame" x="16" y="118" width="329" height="44"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="44" id="hStartBtn"/>
+                                                        </constraints>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="Start Daily Challenge ➔">
+                                                            <fontDescription key="titleFontDescription" type="boldSystem" pointSize="15"/>
+                                                            <color key="baseBackgroundColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        </buttonConfiguration>
+                                                        <connections>
+                                                            <action selector="startChallengeTapped:" destination="dashVC" eventType="touchUpInside" id="actStartChal"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="bottom" secondItem="btnStartChallenge" secondAttribute="bottom" constant="18" id="bStartBtn"/>
+                                                    <constraint firstAttribute="height" constant="180" id="hCardDaily"/>
+                                                    <constraint firstItem="lblDailyDesc" firstAttribute="leading" secondItem="cardDaily" secondAttribute="leading" constant="16" id="lDDesc"/>
+                                                    <constraint firstItem="lblDailyTitle" firstAttribute="leading" secondItem="cardDaily" secondAttribute="leading" constant="16" id="lDTitle"/>
+                                                    <constraint firstItem="btnStartChallenge" firstAttribute="leading" secondItem="cardDaily" secondAttribute="leading" constant="16" id="lStartBtn"/>
+                                                    <constraint firstAttribute="trailing" secondItem="lblDailyDesc" secondAttribute="trailing" constant="16" id="rDDesc"/>
+                                                    <constraint firstAttribute="trailing" secondItem="lblDailyTitle" secondAttribute="trailing" constant="16" id="rDTitle"/>
+                                                    <constraint firstAttribute="trailing" secondItem="btnStartChallenge" secondAttribute="trailing" constant="16" id="rStartBtn"/>
+                                                    <constraint firstItem="lblDailyDesc" firstAttribute="top" secondItem="lblDailyTitle" secondAttribute="bottom" constant="8" id="tDDesc"/>
+                                                    <constraint firstItem="lblDailyTitle" firstAttribute="top" secondItem="cardDaily" secondAttribute="top" constant="14" id="tDTitle"/>
+                                                </constraints>
+                                            </view>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnBudgetQuick">
+                                                <rect key="frame" x="16" y="502" width="361" height="44"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="hBQuick"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="📊 Budget Planner"/>
+                                                <connections>
+                                                    <action selector="budgetPlannerTapped:" destination="dashVC" eventType="touchUpInside" id="actBQuick"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnSavingsQuick">
+                                                <rect key="frame" x="16" y="556" width="361" height="44"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="hSQuick"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="🎯 Savings Goals"/>
+                                                <connections>
+                                                    <action selector="savingsGoalsTapped:" destination="dashVC" eventType="touchUpInside" id="actSQuick"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnChallengesQuick">
+                                                <rect key="frame" x="16" y="610" width="361" height="44"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="hCQuick"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="⚔️ Financial Challenges"/>
+                                                <connections>
+                                                    <action selector="challengesTapped:" destination="dashVC" eventType="touchUpInside" id="actCQuick"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="740" id="hContentDash"/>
+                                            <constraint firstItem="btnBudgetQuick" firstAttribute="leading" secondItem="contentDash" secondAttribute="leading" constant="16" id="lBQ"/>
+                                            <constraint firstItem="cardBalance" firstAttribute="leading" secondItem="contentDash" secondAttribute="leading" constant="16" id="lBalC"/>
+                                            <constraint firstItem="btnChallengesQuick" firstAttribute="leading" secondItem="contentDash" secondAttribute="leading" constant="16" id="lCQ"/>
+                                            <constraint firstItem="lblDashWelcome" firstAttribute="leading" secondItem="contentDash" secondAttribute="leading" constant="16" id="lDWelcome"/>
+                                            <constraint firstItem="cardDaily" firstAttribute="leading" secondItem="contentDash" secondAttribute="leading" constant="16" id="lDaiC"/>
+                                            <constraint firstItem="cardGamify" firstAttribute="leading" secondItem="contentDash" secondAttribute="leading" constant="16" id="lGamC"/>
+                                            <constraint firstItem="btnSavingsQuick" firstAttribute="leading" secondItem="contentDash" secondAttribute="leading" constant="16" id="lSQ"/>
+                                            <constraint firstAttribute="trailing" secondItem="btnBudgetQuick" secondAttribute="trailing" constant="16" id="rBQ"/>
+                                            <constraint firstAttribute="trailing" secondItem="cardBalance" secondAttribute="trailing" constant="16" id="rBalC"/>
+                                            <constraint firstAttribute="trailing" secondItem="btnChallengesQuick" secondAttribute="trailing" constant="16" id="rCQ"/>
+                                            <constraint firstAttribute="trailing" secondItem="lblDashWelcome" secondAttribute="trailing" constant="16" id="rDWelcome"/>
+                                            <constraint firstAttribute="trailing" secondItem="cardDaily" secondAttribute="trailing" constant="16" id="rDaiC"/>
+                                            <constraint firstAttribute="trailing" secondItem="cardGamify" secondAttribute="trailing" constant="16" id="rGamC"/>
+                                            <constraint firstAttribute="trailing" secondItem="btnSavingsQuick" secondAttribute="trailing" constant="16" id="rSQ"/>
+                                            <constraint firstItem="btnBudgetQuick" firstAttribute="top" secondItem="cardDaily" secondAttribute="bottom" constant="16" id="tBQ"/>
+                                            <constraint firstItem="cardBalance" firstAttribute="top" secondItem="lblDashWelcome" secondAttribute="bottom" constant="12" id="tBalC"/>
+                                            <constraint firstItem="btnChallengesQuick" firstAttribute="top" secondItem="btnSavingsQuick" secondAttribute="bottom" constant="10" id="tCQ"/>
+                                            <constraint firstItem="lblDashWelcome" firstAttribute="top" secondItem="contentDash" secondAttribute="top" constant="16" id="tDWelcome"/>
+                                            <constraint firstItem="cardDaily" firstAttribute="top" secondItem="cardGamify" secondAttribute="bottom" constant="12" id="tDaiC"/>
+                                            <constraint firstItem="cardGamify" firstAttribute="top" secondItem="cardBalance" secondAttribute="bottom" constant="12" id="tGamC"/>
+                                            <constraint firstItem="btnSavingsQuick" firstAttribute="top" secondItem="btnBudgetQuick" secondAttribute="bottom" constant="10" id="tSQ"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="contentDash" secondAttribute="bottom" id="bContent"/>
+                                    <constraint firstItem="contentDash" firstAttribute="leading" secondItem="scrollDash" secondAttribute="leading" id="lContent"/>
+                                    <constraint firstAttribute="trailing" secondItem="contentDash" secondAttribute="trailing" id="rContent"/>
+                                    <constraint firstItem="contentDash" firstAttribute="top" secondItem="scrollDash" secondAttribute="top" id="tContent"/>
+                                    <constraint firstItem="contentDash" firstAttribute="width" secondItem="scrollDash" secondAttribute="width" id="wContent"/>
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safeAreaDash"/>
+                        <color key="backgroundColor" red="0.96470588239999999" green="0.97254901959999995" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="safeAreaDash" firstAttribute="bottom" secondItem="scrollDash" secondAttribute="bottom" id="bScrollD"/>
+                            <constraint firstItem="scrollDash" firstAttribute="leading" secondItem="safeAreaDash" secondAttribute="leading" id="lScrollD"/>
+                            <constraint firstItem="safeAreaDash" firstAttribute="trailing" secondItem="scrollDash" secondAttribute="trailing" id="rScrollD"/>
+                            <constraint firstItem="scrollDash" firstAttribute="top" secondItem="safeAreaDash" secondAttribute="top" id="tScrollD"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="MoneyMinds" id="navItemDash"/>
+                    <connections>
+                        <outlet property="balanceAmountLabel" destination="lblBalAmount" id="outBalAmount"/>
+                        <outlet property="balanceCardView" destination="cardBalance" id="outBalCard"/>
+                        <outlet property="budgetPlannerButton" destination="btnBudgetQuick" id="outBQuick"/>
+                        <outlet property="challengeCardView" destination="cardDaily" id="outDCard"/>
+                        <outlet property="challengesButton" destination="btnChallengesQuick" id="outCQuick"/>
+                        <outlet property="dailyChallengeDescLabel" destination="lblDailyDesc" id="outDDesc"/>
+                        <outlet property="dailyChallengeTitleLabel" destination="lblDailyTitle" id="outDTitle"/>
+                        <outlet property="gamificationCardView" destination="cardGamify" id="outGCard"/>
+                        <outlet property="levelBadgeLabel" destination="lblLevel" id="outLevel"/>
+                        <outlet property="savingsAmountLabel" destination="lblSavAmount" id="outSavAmount"/>
+                        <outlet property="savingsGoalsButton" destination="btnSavingsQuick" id="outSQuick"/>
+                        <outlet property="scrollView" destination="scrollDash" id="outScroll"/>
+                        <outlet property="startChallengeButton" destination="btnStartChallenge" id="outStartChal"/>
+                        <outlet property="welcomeLabel" destination="lblDashWelcome" id="outDWelcome"/>
+                        <outlet property="xpPointsLabel" destination="lblXP" id="outXP"/>
+                        <outlet property="xpProgressDescriptionLabel" destination="lblXPDesc" id="outXPDesc"/>
+                        <outlet property="xpProgressView" destination="progressXP" id="outXPProg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespDash" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3200" y="-800"/>
+        </scene>
+        <!--Budget-->
+        <scene sceneID="budgetNavScene">
+            <objects>
+                <navigationController id="navBudget" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Budget" image="dollarsign.circle" selectedImage="dollarsign.circle.fill" id="tabItemBudget"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="navBarBudget">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="budgetVC" kind="relationship" relationship="rootViewController" id="segBudgetRoot"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespBudgetNav" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2300" y="-100"/>
+        </scene>
+        <!--Budget Planner-->
+        <scene sceneID="budgetScene">
+            <objects>
+                <viewController storyboardIdentifier="BudgetViewController" id="budgetVC" customClass="BudgetViewController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="viewBudget">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardIncome">
+                                <rect key="frame" x="16" y="129" width="361" height="96"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Virtual Monthly Income (₹)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtIncome">
+                                        <rect key="frame" x="12" y="12" width="205" height="40"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="40" id="hTxtInc"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnSetIncome">
+                                        <rect key="frame" x="227" y="12" width="122" height="40"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="40" id="hSetInc"/>
+                                            <constraint firstAttribute="width" constant="122" id="wSetInc"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Set Income"/>
+                                        <connections>
+                                            <action selector="setIncomeTapped:" destination="budgetVC" eventType="touchUpInside" id="actSetInc"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Remaining Balance: ₹10,000.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblRemaining">
+                                        <rect key="frame" x="12" y="60" width="337" height="24"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="lblRemaining" secondAttribute="bottom" constant="12" id="bRem"/>
+                                    <constraint firstItem="btnSetIncome" firstAttribute="centerY" secondItem="txtIncome" secondAttribute="centerY" id="cySetInc"/>
+                                    <constraint firstAttribute="height" constant="96" id="hCardInc"/>
+                                    <constraint firstItem="lblRemaining" firstAttribute="leading" secondItem="cardIncome" secondAttribute="leading" constant="12" id="lRem"/>
+                                    <constraint firstItem="btnSetIncome" firstAttribute="leading" secondItem="txtIncome" secondAttribute="trailing" constant="10" id="lSetInc"/>
+                                    <constraint firstItem="txtIncome" firstAttribute="leading" secondItem="cardIncome" secondAttribute="leading" constant="12" id="lTxtInc"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblRemaining" secondAttribute="trailing" constant="12" id="rRem"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnSetIncome" secondAttribute="trailing" constant="12" id="rSetInc"/>
+                                    <constraint firstItem="lblRemaining" firstAttribute="top" secondItem="txtIncome" secondAttribute="bottom" constant="8" id="tRem"/>
+                                    <constraint firstItem="txtIncome" firstAttribute="top" secondItem="cardIncome" secondAttribute="top" constant="12" id="tTxtInc"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardAddExpense">
+                                <rect key="frame" x="16" y="235" width="361" height="190"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Expense Title (e.g. Bus Pass)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtExpTitle">
+                                        <rect key="frame" x="12" y="12" width="205" height="38"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="38" id="hTxtTitle"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="₹ Amount" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtExpAmount">
+                                        <rect key="frame" x="227" y="12" width="122" height="38"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="38" id="hExpAmt"/>
+                                            <constraint firstAttribute="width" constant="122" id="wExpAmt"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
+                                    </textField>
+                                    <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="segCategory">
+                                        <rect key="frame" x="12" y="60" width="337" height="32"/>
+                                        <segments>
+                                            <segment title="Food 🍔"/>
+                                            <segment title="Transport 🚌"/>
+                                            <segment title="Books 📚"/>
+                                            <segment title="Other 📦"/>
+                                        </segments>
+                                    </segmentedControl>
+                                    <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="50" minValue="10" maxValue="90" translatesAutoresizingMaskIntoConstraints="NO" id="sliderAlloc">
+                                        <rect key="frame" x="12" y="103" width="337" height="34"/>
+                                        <connections>
+                                            <action selector="sliderValueChanged:" destination="budgetVC" eventType="valueChanged" id="actSlider"/>
+                                        </connections>
+                                    </slider>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Discretionary Spending Limit: 50%" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblSlider">
+                                        <rect key="frame" x="12" y="141" width="196" height="15"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnAddExpense">
+                                        <rect key="frame" x="219" y="142" width="130" height="36"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="36" id="hAddExpBtn"/>
+                                            <constraint firstAttribute="width" constant="130" id="wAddExpBtn"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="+ Add Expense">
+                                            <fontDescription key="titleFontDescription" type="boldSystem" pointSize="13"/>
+                                            <color key="baseBackgroundColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="addExpenseTapped:" destination="budgetVC" eventType="touchUpInside" id="actAddExp"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="btnAddExpense" secondAttribute="bottom" constant="12" id="bAddExpBtn"/>
+                                    <constraint firstItem="txtExpAmount" firstAttribute="centerY" secondItem="txtExpTitle" secondAttribute="centerY" id="cyExpAmt"/>
+                                    <constraint firstAttribute="height" constant="190" id="hCardAddExp"/>
+                                    <constraint firstItem="txtExpAmount" firstAttribute="leading" secondItem="txtExpTitle" secondAttribute="trailing" constant="10" id="lExpAmt"/>
+                                    <constraint firstItem="txtExpTitle" firstAttribute="leading" secondItem="cardAddExpense" secondAttribute="leading" constant="12" id="lExpTitle"/>
+                                    <constraint firstItem="lblSlider" firstAttribute="leading" secondItem="cardAddExpense" secondAttribute="leading" constant="12" id="lLblSlider"/>
+                                    <constraint firstItem="segCategory" firstAttribute="leading" secondItem="cardAddExpense" secondAttribute="leading" constant="12" id="lSegCat"/>
+                                    <constraint firstItem="sliderAlloc" firstAttribute="leading" secondItem="cardAddExpense" secondAttribute="leading" constant="12" id="lSlider"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnAddExpense" secondAttribute="trailing" constant="12" id="rAddExpBtn"/>
+                                    <constraint firstAttribute="trailing" secondItem="txtExpAmount" secondAttribute="trailing" constant="12" id="rExpAmt"/>
+                                    <constraint firstAttribute="trailing" secondItem="segCategory" secondAttribute="trailing" constant="12" id="rSegCat"/>
+                                    <constraint firstAttribute="trailing" secondItem="sliderAlloc" secondAttribute="trailing" constant="12" id="rSlider"/>
+                                    <constraint firstItem="txtExpTitle" firstAttribute="top" secondItem="cardAddExpense" secondAttribute="top" constant="12" id="tExpTitle"/>
+                                    <constraint firstItem="lblSlider" firstAttribute="top" secondItem="sliderAlloc" secondAttribute="bottom" constant="4" id="tLblSlider"/>
+                                    <constraint firstItem="segCategory" firstAttribute="top" secondItem="txtExpTitle" secondAttribute="bottom" constant="10" id="tSegCat"/>
+                                    <constraint firstItem="sliderAlloc" firstAttribute="top" secondItem="segCategory" secondAttribute="bottom" constant="12" id="tSlider"/>
+                                </constraints>
+                            </view>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="tableExpenses">
+                                <rect key="frame" x="16" y="435" width="361" height="314"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="ExpenseCell" textLabel="txtCellT" detailTextLabel="txtCellSub" style="IBUITableViewCellStyleSubtitle" id="cellExp">
+                                        <rect key="frame" x="0.0" y="50" width="361" height="51"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="cellExp" id="cvExp">
+                                            <rect key="frame" x="0.0" y="0.0" width="361" height="51"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="txtCellT">
+                                                    <rect key="frame" x="20" y="7.3333333333333357" width="30" height="18"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="txtCellSub">
+                                                    <rect key="frame" x="19.999999999999996" y="27.999999999999996" width="43.666666666666664" height="14.333333333333334"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safeAreaBudget"/>
+                        <color key="backgroundColor" red="0.96470588239999999" green="0.97254901959999995" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="safeAreaBudget" firstAttribute="bottom" secondItem="tableExpenses" secondAttribute="bottom" constant="20" id="bTableExp"/>
+                            <constraint firstItem="cardAddExpense" firstAttribute="leading" secondItem="safeAreaBudget" secondAttribute="leading" constant="16" id="lCardExp"/>
+                            <constraint firstItem="cardIncome" firstAttribute="leading" secondItem="safeAreaBudget" secondAttribute="leading" constant="16" id="lCardInc"/>
+                            <constraint firstItem="tableExpenses" firstAttribute="leading" secondItem="safeAreaBudget" secondAttribute="leading" constant="16" id="lTableExp"/>
+                            <constraint firstItem="safeAreaBudget" firstAttribute="trailing" secondItem="cardAddExpense" secondAttribute="trailing" constant="16" id="rCardExp"/>
+                            <constraint firstItem="safeAreaBudget" firstAttribute="trailing" secondItem="cardIncome" secondAttribute="trailing" constant="16" id="rCardInc"/>
+                            <constraint firstItem="safeAreaBudget" firstAttribute="trailing" secondItem="tableExpenses" secondAttribute="trailing" constant="16" id="rTableExp"/>
+                            <constraint firstItem="cardAddExpense" firstAttribute="top" secondItem="cardIncome" secondAttribute="bottom" constant="10" id="tCardExp"/>
+                            <constraint firstItem="cardIncome" firstAttribute="top" secondItem="safeAreaBudget" secondAttribute="top" constant="16" id="tCardInc"/>
+                            <constraint firstItem="tableExpenses" firstAttribute="top" secondItem="cardAddExpense" secondAttribute="bottom" constant="10" id="tTableExp"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Budget Planner" id="navItemBudget"/>
+                    <connections>
+                        <outlet property="addExpenseButton" destination="btnAddExpense" id="outAddExpBtn"/>
+                        <outlet property="addExpenseCardView" destination="cardAddExpense" id="outCardAddExp"/>
+                        <outlet property="allocationPercentLabel" destination="lblSlider" id="outLblSlider"/>
+                        <outlet property="budgetAllocationSlider" destination="sliderAlloc" id="outSlider"/>
+                        <outlet property="categorySegmentedControl" destination="segCategory" id="outSegCat"/>
+                        <outlet property="expenseAmountTextField" destination="txtExpAmount" id="outExpAmt"/>
+                        <outlet property="expenseTitleTextField" destination="txtExpTitle" id="outExpTitle"/>
+                        <outlet property="expensesTableView" destination="tableExpenses" id="outTableExp"/>
+                        <outlet property="incomeCardView" destination="cardIncome" id="outCardInc"/>
+                        <outlet property="incomeTextField" destination="txtIncome" id="outTxtInc"/>
+                        <outlet property="remainingBalanceLabel" destination="lblRemaining" id="outRemaining"/>
+                        <outlet property="setIncomeButton" destination="btnSetIncome" id="outSetInc"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespBudget" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3200" y="-100"/>
+        </scene>
+        <!--Savings-->
+        <scene sceneID="savingsNavScene">
+            <objects>
+                <navigationController id="navSavings" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Savings" image="banknote" selectedImage="banknote.fill" id="tabItemSavings"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="navBarSavings">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="savingsVC" kind="relationship" relationship="rootViewController" id="segSavingsRoot"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespSavingsNav" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2300" y="600"/>
+        </scene>
+        <!--Savings Goals-->
+        <scene sceneID="savingsScene">
+            <objects>
+                <viewController storyboardIdentifier="SavingsViewController" id="savingsVC" customClass="SavingsViewController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="viewSavings">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardCreateGoal">
+                                <rect key="frame" x="16" y="129" width="361" height="230"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Goal Name (e.g. Emergency Fund)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtGoalName">
+                                        <rect key="frame" x="12" y="12" width="337" height="38"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="38" id="hGoalName"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Target Amount (₹)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtTargetAmt">
+                                        <rect key="frame" x="12" y="58" width="163.66666666666666" height="38"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="38" id="hTargetAmt"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Saved Amount (₹)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txtSavedAmt">
+                                        <rect key="frame" x="185.66666666666663" y="58" width="163.33333333333337" height="38"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="38" id="hSavedAmt"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
+                                    </textField>
+                                    <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="5000" minValue="1000" maxValue="50000" translatesAutoresizingMaskIntoConstraints="NO" id="sliderTarget">
+                                        <rect key="frame" x="12" y="106" width="337" height="34"/>
+                                        <connections>
+                                            <action selector="sliderChanged:" destination="savingsVC" eventType="valueChanged" id="actSavSlider"/>
+                                        </connections>
+                                    </slider>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Slider Quick Target: ₹5,000" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblSliderTarget">
+                                        <rect key="frame" x="12" y="144" width="337" height="15"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnCreateGoal">
+                                        <rect key="frame" x="12" y="172" width="337" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="hCreateGoal"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="+ Create Savings Goal">
+                                            <fontDescription key="titleFontDescription" type="boldSystem" pointSize="15"/>
+                                            <color key="baseBackgroundColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="createGoalTapped:" destination="savingsVC" eventType="touchUpInside" id="actCreateGoal"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="btnCreateGoal" secondAttribute="bottom" constant="14" id="bBtnGoal"/>
+                                    <constraint firstItem="txtSavedAmt" firstAttribute="centerY" secondItem="txtTargetAmt" secondAttribute="centerY" id="cySavedAmt"/>
+                                    <constraint firstAttribute="height" constant="230" id="hCardGoal"/>
+                                    <constraint firstItem="btnCreateGoal" firstAttribute="leading" secondItem="cardCreateGoal" secondAttribute="leading" constant="12" id="lBtnGoal"/>
+                                    <constraint firstItem="txtGoalName" firstAttribute="leading" secondItem="cardCreateGoal" secondAttribute="leading" constant="12" id="lGoalName"/>
+                                    <constraint firstItem="lblSliderTarget" firstAttribute="leading" secondItem="cardCreateGoal" secondAttribute="leading" constant="12" id="lLblSliderT"/>
+                                    <constraint firstItem="txtSavedAmt" firstAttribute="leading" secondItem="txtTargetAmt" secondAttribute="trailing" constant="10" id="lSavedAmt"/>
+                                    <constraint firstItem="sliderTarget" firstAttribute="leading" secondItem="cardCreateGoal" secondAttribute="leading" constant="12" id="lSliderT"/>
+                                    <constraint firstItem="txtTargetAmt" firstAttribute="leading" secondItem="cardCreateGoal" secondAttribute="leading" constant="12" id="lTargetAmt"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnCreateGoal" secondAttribute="trailing" constant="12" id="rBtnGoal"/>
+                                    <constraint firstAttribute="trailing" secondItem="txtGoalName" secondAttribute="trailing" constant="12" id="rGoalName"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblSliderTarget" secondAttribute="trailing" constant="12" id="rLblSliderT"/>
+                                    <constraint firstAttribute="trailing" secondItem="txtSavedAmt" secondAttribute="trailing" constant="12" id="rSavedAmt"/>
+                                    <constraint firstAttribute="trailing" secondItem="sliderTarget" secondAttribute="trailing" constant="12" id="rSliderT"/>
+                                    <constraint firstItem="txtGoalName" firstAttribute="top" secondItem="cardCreateGoal" secondAttribute="top" constant="12" id="tGoalName"/>
+                                    <constraint firstItem="lblSliderTarget" firstAttribute="top" secondItem="sliderTarget" secondAttribute="bottom" constant="4" id="tLblSliderT"/>
+                                    <constraint firstItem="sliderTarget" firstAttribute="top" secondItem="txtTargetAmt" secondAttribute="bottom" constant="10" id="tSliderT"/>
+                                    <constraint firstItem="txtTargetAmt" firstAttribute="top" secondItem="txtGoalName" secondAttribute="bottom" constant="8" id="tTargetAmt"/>
+                                    <constraint firstItem="txtSavedAmt" firstAttribute="width" secondItem="txtTargetAmt" secondAttribute="width" id="wGoalCols"/>
+                                </constraints>
+                            </view>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="tableGoals">
+                                <rect key="frame" x="16" y="375" width="361" height="374"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="SavingsGoalCell" textLabel="txtGoalT" detailTextLabel="txtGoalSub" style="IBUITableViewCellStyleSubtitle" id="cellGoal">
+                                        <rect key="frame" x="0.0" y="50" width="361" height="51"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="cellGoal" id="cvGoal">
+                                            <rect key="frame" x="0.0" y="0.0" width="361" height="51"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="txtGoalT">
+                                                    <rect key="frame" x="20" y="7.3333333333333357" width="30" height="18"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="txtGoalSub">
+                                                    <rect key="frame" x="19.999999999999996" y="27.999999999999996" width="43.666666666666664" height="14.333333333333334"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safeAreaSavings"/>
+                        <color key="backgroundColor" red="0.96470588239999999" green="0.97254901959999995" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="safeAreaSavings" firstAttribute="bottom" secondItem="tableGoals" secondAttribute="bottom" constant="20" id="bTableGoals"/>
+                            <constraint firstItem="cardCreateGoal" firstAttribute="leading" secondItem="safeAreaSavings" secondAttribute="leading" constant="16" id="lCardGoal"/>
+                            <constraint firstItem="tableGoals" firstAttribute="leading" secondItem="safeAreaSavings" secondAttribute="leading" constant="16" id="lTableGoals"/>
+                            <constraint firstItem="safeAreaSavings" firstAttribute="trailing" secondItem="cardCreateGoal" secondAttribute="trailing" constant="16" id="rCardGoal"/>
+                            <constraint firstItem="safeAreaSavings" firstAttribute="trailing" secondItem="tableGoals" secondAttribute="trailing" constant="16" id="rTableGoals"/>
+                            <constraint firstItem="cardCreateGoal" firstAttribute="top" secondItem="safeAreaSavings" secondAttribute="top" constant="16" id="tCardGoal"/>
+                            <constraint firstItem="tableGoals" firstAttribute="top" secondItem="cardCreateGoal" secondAttribute="bottom" constant="16" id="tTableGoals"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Savings Goals" id="navItemSavings"/>
+                    <connections>
+                        <outlet property="addGoalCardView" destination="cardCreateGoal" id="outCardGoal"/>
+                        <outlet property="createGoalButton" destination="btnCreateGoal" id="outBtnGoal"/>
+                        <outlet property="goalNameTextField" destination="txtGoalName" id="outGoalName"/>
+                        <outlet property="goalsTableView" destination="tableGoals" id="outTableGoals"/>
+                        <outlet property="initialSavedTextField" destination="txtSavedAmt" id="outSavedAmt"/>
+                        <outlet property="sliderValueLabel" destination="lblSliderTarget" id="outLblSliderT"/>
+                        <outlet property="targetAmountSlider" destination="sliderTarget" id="outSliderT"/>
+                        <outlet property="targetAmountTextField" destination="txtTargetAmt" id="outTargetAmt"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespSavings" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3200" y="600"/>
+        </scene>
+        <!--Challenges-->
+        <scene sceneID="challengesNavScene">
+            <objects>
+                <navigationController id="navChallenges" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Challenges" image="gamecontroller" selectedImage="gamecontroller.fill" id="tabItemChallenges"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="navBarChallenges">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="challengesVC" kind="relationship" relationship="rootViewController" id="segChallengesRoot"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespChallengesNav" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2300" y="1300"/>
+        </scene>
+        <!--Financial Challenges-->
+        <scene sceneID="challengesScene">
+            <objects>
+                <viewController storyboardIdentifier="ChallengesViewController" id="challengesVC" customClass="ChallengesViewController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="viewChallenges">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardChalProg">
+                                <rect key="frame" x="16" y="129" width="361" height="50"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Challenge 1 of 5" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblChalNum">
+                                        <rect key="frame" x="15.999999999999993" y="15.333333333333341" width="123.33333333333331" height="19.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total XP: 0 pts" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblChalXP">
+                                        <rect key="frame" x="238.66666666666666" y="16" width="106.33333333333334" height="18"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                        <color key="textColor" red="0.97647058819999999" green="0.6588235294" blue="0.1450980392" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="lblChalNum" firstAttribute="centerY" secondItem="cardChalProg" secondAttribute="centerY" id="cyChalNum"/>
+                                    <constraint firstItem="lblChalXP" firstAttribute="centerY" secondItem="cardChalProg" secondAttribute="centerY" id="cyChalXP"/>
+                                    <constraint firstAttribute="height" constant="50" id="hCardChalProg"/>
+                                    <constraint firstItem="lblChalNum" firstAttribute="leading" secondItem="cardChalProg" secondAttribute="leading" constant="16" id="lChalNum"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblChalXP" secondAttribute="trailing" constant="16" id="rChalXP"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardScenario">
+                                <rect key="frame" x="16" y="191" width="361" height="120"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Scenario loading..." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblScenario">
+                                        <rect key="frame" x="16" y="16" width="329" height="88"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="lblScenario" secondAttribute="bottom" constant="16" id="bScenario"/>
+                                    <constraint firstAttribute="height" constant="120" id="hCardScenario"/>
+                                    <constraint firstItem="lblScenario" firstAttribute="leading" secondItem="cardScenario" secondAttribute="leading" constant="16" id="lScenario"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblScenario" secondAttribute="trailing" constant="16" id="rScenario"/>
+                                    <constraint firstItem="lblScenario" firstAttribute="top" secondItem="cardScenario" secondAttribute="top" constant="16" id="tScenario"/>
+                                </constraints>
+                            </view>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="stackOptions">
+                                <rect key="frame" x="16" y="327" width="361" height="174"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnOpt1">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="hOpt1"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Option 1"/>
+                                        <connections>
+                                            <action selector="optionTapped:" destination="challengesVC" eventType="touchUpInside" id="actOpt1"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnOpt2">
+                                        <rect key="frame" x="0.0" y="62" width="361" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="hOpt2"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Option 2"/>
+                                        <connections>
+                                            <action selector="optionTapped:" destination="challengesVC" eventType="touchUpInside" id="actOpt2"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnOpt3">
+                                        <rect key="frame" x="0.0" y="124" width="361" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="hOpt3"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Option 3"/>
+                                        <connections>
+                                            <action selector="optionTapped:" destination="challengesVC" eventType="touchUpInside" id="actOpt3"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardResult">
+                                <rect key="frame" x="16" y="517" width="361" height="160"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Result Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblResultTitle">
+                                        <rect key="frame" x="16" y="11.999999999999998" width="329" height="20.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Explanation text goes here..." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblResultExp">
+                                        <rect key="frame" x="16" y="38.333333333333371" width="329" height="52"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="52" id="hResultExp"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnNextChal">
+                                        <rect key="frame" x="16" y="104" width="329" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="hNextChal"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Next Challenge ➔">
+                                            <fontDescription key="titleFontDescription" type="boldSystem" pointSize="15"/>
+                                            <color key="baseBackgroundColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="nextChallengeTapped:" destination="challengesVC" eventType="touchUpInside" id="actNextChal"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="btnNextChal" secondAttribute="bottom" constant="12" id="bNextC"/>
+                                    <constraint firstAttribute="height" constant="160" id="hCardResult"/>
+                                    <constraint firstItem="btnNextChal" firstAttribute="leading" secondItem="cardResult" secondAttribute="leading" constant="16" id="lNextC"/>
+                                    <constraint firstItem="lblResultExp" firstAttribute="leading" secondItem="cardResult" secondAttribute="leading" constant="16" id="lResE"/>
+                                    <constraint firstItem="lblResultTitle" firstAttribute="leading" secondItem="cardResult" secondAttribute="leading" constant="16" id="lResT"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnNextChal" secondAttribute="trailing" constant="16" id="rNextC"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblResultExp" secondAttribute="trailing" constant="16" id="rResE"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblResultTitle" secondAttribute="trailing" constant="16" id="rResT"/>
+                                    <constraint firstItem="lblResultExp" firstAttribute="top" secondItem="lblResultTitle" secondAttribute="bottom" constant="6" id="tResE"/>
+                                    <constraint firstItem="lblResultTitle" firstAttribute="top" secondItem="cardResult" secondAttribute="top" constant="12" id="tResT"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safeAreaChallenges"/>
+                        <color key="backgroundColor" red="0.96470588239999999" green="0.97254901959999995" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="cardChalProg" firstAttribute="leading" secondItem="safeAreaChallenges" secondAttribute="leading" constant="16" id="lCardCP"/>
+                            <constraint firstItem="cardResult" firstAttribute="leading" secondItem="safeAreaChallenges" secondAttribute="leading" constant="16" id="lCardRes"/>
+                            <constraint firstItem="cardScenario" firstAttribute="leading" secondItem="safeAreaChallenges" secondAttribute="leading" constant="16" id="lCardScen"/>
+                            <constraint firstItem="stackOptions" firstAttribute="leading" secondItem="safeAreaChallenges" secondAttribute="leading" constant="16" id="lStackOpt"/>
+                            <constraint firstItem="safeAreaChallenges" firstAttribute="trailing" secondItem="cardChalProg" secondAttribute="trailing" constant="16" id="rCardCP"/>
+                            <constraint firstItem="safeAreaChallenges" firstAttribute="trailing" secondItem="cardResult" secondAttribute="trailing" constant="16" id="rCardRes"/>
+                            <constraint firstItem="safeAreaChallenges" firstAttribute="trailing" secondItem="cardScenario" secondAttribute="trailing" constant="16" id="rCardScen"/>
+                            <constraint firstItem="safeAreaChallenges" firstAttribute="trailing" secondItem="stackOptions" secondAttribute="trailing" constant="16" id="rStackOpt"/>
+                            <constraint firstItem="cardChalProg" firstAttribute="top" secondItem="safeAreaChallenges" secondAttribute="top" constant="16" id="tCardCP"/>
+                            <constraint firstItem="cardResult" firstAttribute="top" secondItem="stackOptions" secondAttribute="bottom" constant="16" id="tCardRes"/>
+                            <constraint firstItem="cardScenario" firstAttribute="top" secondItem="cardChalProg" secondAttribute="bottom" constant="12" id="tCardScen"/>
+                            <constraint firstItem="stackOptions" firstAttribute="top" secondItem="cardScenario" secondAttribute="bottom" constant="16" id="tStackOpt"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Financial Challenges" id="navItemChallenges"/>
+                    <connections>
+                        <outlet property="challengeNumberLabel" destination="lblChalNum" id="outChalNum"/>
+                        <outlet property="nextChallengeButton" destination="btnNextChal" id="outNextChal"/>
+                        <outlet property="option1Button" destination="btnOpt1" id="outOpt1"/>
+                        <outlet property="option2Button" destination="btnOpt2" id="outOpt2"/>
+                        <outlet property="option3Button" destination="btnOpt3" id="outOpt3"/>
+                        <outlet property="progressCardView" destination="cardChalProg" id="outCardCP"/>
+                        <outlet property="resultCardView" destination="cardResult" id="outCardRes"/>
+                        <outlet property="resultExplanationLabel" destination="lblResultExp" id="outResultExp"/>
+                        <outlet property="resultTitleLabel" destination="lblResultTitle" id="outResultTitle"/>
+                        <outlet property="scenarioCardView" destination="cardScenario" id="outCardScen"/>
+                        <outlet property="scenarioTextLabel" destination="lblScenario" id="outScenario"/>
+                        <outlet property="xpBadgeLabel" destination="lblChalXP" id="outChalXP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespChallenges" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3200" y="1300"/>
+        </scene>
+        <!--Profile-->
+        <scene sceneID="profileNavScene">
+            <objects>
+                <navigationController id="navProfile" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Profile" image="person.crop.circle" selectedImage="person.crop.circle.fill" id="tabItemProfile"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="navBarProfile">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="profileVC" kind="relationship" relationship="rootViewController" id="segProfileRoot"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespProfileNav" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2300" y="2000"/>
+        </scene>
+        <!--Profile & Settings-->
+        <scene sceneID="profileScene">
+            <objects>
+                <viewController storyboardIdentifier="ProfileViewController" id="profileVC" customClass="ProfileViewController" customModule="MoneyMind" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="viewProfile">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardProfUser">
+                                <rect key="frame" x="16" y="129" width="361" height="80"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="🎓" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblAvatar">
+                                        <rect key="frame" x="16" y="16" width="48" height="48"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="48" id="hAv"/>
+                                            <constraint firstAttribute="width" constant="48" id="wAv"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="40"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="StudentPlayer" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblProfUser">
+                                        <rect key="frame" x="76" y="16" width="269" height="23"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="student@college.edu" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblProfEmail">
+                                        <rect key="frame" x="76" y="43" width="269" height="17"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="lblAvatar" firstAttribute="centerY" secondItem="cardProfUser" secondAttribute="centerY" id="cyAv"/>
+                                    <constraint firstAttribute="height" constant="80" id="hCardProfUser"/>
+                                    <constraint firstItem="lblAvatar" firstAttribute="leading" secondItem="cardProfUser" secondAttribute="leading" constant="16" id="lAv"/>
+                                    <constraint firstItem="lblProfEmail" firstAttribute="leading" secondItem="lblAvatar" secondAttribute="trailing" constant="12" id="lProfE"/>
+                                    <constraint firstItem="lblProfUser" firstAttribute="leading" secondItem="lblAvatar" secondAttribute="trailing" constant="12" id="lProfU"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblProfEmail" secondAttribute="trailing" constant="16" id="rProfE"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblProfUser" secondAttribute="trailing" constant="16" id="rProfU"/>
+                                    <constraint firstItem="lblProfEmail" firstAttribute="top" secondItem="lblProfUser" secondAttribute="bottom" constant="4" id="tProfE"/>
+                                    <constraint firstItem="lblProfUser" firstAttribute="top" secondItem="cardProfUser" secondAttribute="top" constant="16" id="tProfU"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardProfStats">
+                                <rect key="frame" x="16" y="221" width="361" height="130"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Current XP: 0 XP" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblStatXP">
+                                        <rect key="frame" x="16" y="14" width="329" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                        <color key="textColor" red="0.97647058819999999" green="0.6588235294" blue="0.1450980392" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Current Level: Level 1 (Novice)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblStatLevel">
+                                        <rect key="frame" x="16" y="38" width="329" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Challenges Completed: 0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblStatChal">
+                                        <rect key="frame" x="16" y="62" width="329" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" red="0.18039215689999999" green="0.49019607840000001" blue="0.1960784314" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total Saved: ₹0.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblStatSav">
+                                        <rect key="frame" x="16" y="86" width="329" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" red="0.3921568627" green="0.47058823529999999" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="130" id="hCardProfStats"/>
+                                    <constraint firstItem="lblStatChal" firstAttribute="leading" secondItem="cardProfStats" secondAttribute="leading" constant="16" id="lStatC"/>
+                                    <constraint firstItem="lblStatLevel" firstAttribute="leading" secondItem="cardProfStats" secondAttribute="leading" constant="16" id="lStatLev"/>
+                                    <constraint firstItem="lblStatSav" firstAttribute="leading" secondItem="cardProfStats" secondAttribute="leading" constant="16" id="lStatS"/>
+                                    <constraint firstItem="lblStatXP" firstAttribute="leading" secondItem="cardProfStats" secondAttribute="leading" constant="16" id="lStatXP"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblStatChal" secondAttribute="trailing" constant="16" id="rStatC"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblStatLevel" secondAttribute="trailing" constant="16" id="rStatLev"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblStatSav" secondAttribute="trailing" constant="16" id="rStatS"/>
+                                    <constraint firstAttribute="trailing" secondItem="lblStatXP" secondAttribute="trailing" constant="16" id="rStatXP"/>
+                                    <constraint firstItem="lblStatChal" firstAttribute="top" secondItem="lblStatLevel" secondAttribute="bottom" constant="6" id="tStatC"/>
+                                    <constraint firstItem="lblStatLevel" firstAttribute="top" secondItem="lblStatXP" secondAttribute="bottom" constant="6" id="tStatLev"/>
+                                    <constraint firstItem="lblStatSav" firstAttribute="top" secondItem="lblStatChal" secondAttribute="bottom" constant="6" id="tStatS"/>
+                                    <constraint firstItem="lblStatXP" firstAttribute="top" secondItem="cardProfStats" secondAttribute="top" constant="14" id="tStatXP"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardSettings">
+                                <rect key="frame" x="16" y="363" width="361" height="60"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Daily Challenge Reminders: ON" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lblSwitch">
+                                        <rect key="frame" x="16" y="21.666666666666686" width="252" height="17"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="switchNotify">
+                                        <rect key="frame" x="284" y="16" width="63" height="28"/>
+                                        <connections>
+                                            <action selector="notificationSwitchChanged:" destination="profileVC" eventType="valueChanged" id="actSwitch"/>
+                                        </connections>
+                                    </switch>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="switchNotify" firstAttribute="centerY" secondItem="cardSettings" secondAttribute="centerY" id="cyNotify"/>
+                                    <constraint firstItem="lblSwitch" firstAttribute="centerY" secondItem="cardSettings" secondAttribute="centerY" id="cySwitch"/>
+                                    <constraint firstAttribute="height" constant="60" id="hCardSettings"/>
+                                    <constraint firstItem="switchNotify" firstAttribute="leading" secondItem="lblSwitch" secondAttribute="trailing" constant="16" id="lNotify"/>
+                                    <constraint firstItem="lblSwitch" firstAttribute="leading" secondItem="cardSettings" secondAttribute="leading" constant="16" id="lSwitch"/>
+                                    <constraint firstAttribute="trailing" secondItem="switchNotify" secondAttribute="trailing" constant="16" id="rSwitch"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cardTips">
+                                <rect key="frame" x="16" y="435" width="361" height="130"/>
+                                <subviews>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="💡 Financial Literacy Tip will appear here..." textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="txtViewTip">
+                                        <rect key="frame" x="12" y="10" width="337" height="74"/>
+                                        <color key="backgroundColor" red="0.90980392160000001" green="0.96078431369999995" blue="0.91372549020000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <color key="textColor" red="0.1058823529" green="0.36862745099999999" blue="0.12549019610000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnNextTip">
+                                        <rect key="frame" x="249" y="90" width="100" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="hNextTip"/>
+                                            <constraint firstAttribute="width" constant="100" id="wNextTip"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Next Tip 💡">
+                                            <fontDescription key="titleFontDescription" type="boldSystem" pointSize="12"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="refreshTipTapped:" destination="profileVC" eventType="touchUpInside" id="actNextTip"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="btnNextTip" secondAttribute="bottom" constant="10" id="bNextTip"/>
+                                    <constraint firstAttribute="height" constant="130" id="hCardTips"/>
+                                    <constraint firstItem="txtViewTip" firstAttribute="leading" secondItem="cardTips" secondAttribute="leading" constant="12" id="lTip"/>
+                                    <constraint firstAttribute="trailing" secondItem="btnNextTip" secondAttribute="trailing" constant="12" id="rNextTip"/>
+                                    <constraint firstAttribute="trailing" secondItem="txtViewTip" secondAttribute="trailing" constant="12" id="rTip"/>
+                                    <constraint firstItem="btnNextTip" firstAttribute="top" secondItem="txtViewTip" secondAttribute="bottom" constant="6" id="tNextTipBtn"/>
+                                    <constraint firstItem="txtViewTip" firstAttribute="top" secondItem="cardTips" secondAttribute="top" constant="10" id="tTip"/>
+                                </constraints>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnViewBadges">
+                                <rect key="frame" x="16" y="581" width="361" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="hViewBadges"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="🏆 View All Badges &amp; Rewards"/>
+                                <connections>
+                                    <action selector="viewBadgesTapped:" destination="profileVC" eventType="touchUpInside" id="actViewBadges"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btnReset">
+                                <rect key="frame" x="16" y="637" width="361" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="hResetBtn"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="⚠️ Reset All Progress">
+                                    <color key="baseForegroundColor" systemColor="systemRedColor"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="resetProgressTapped:" destination="profileVC" eventType="touchUpInside" id="actReset"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safeAreaProfile"/>
+                        <color key="backgroundColor" red="0.96470588239999999" green="0.97254901959999995" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="cardProfStats" firstAttribute="leading" secondItem="safeAreaProfile" secondAttribute="leading" constant="16" id="lCardPS"/>
+                            <constraint firstItem="cardProfUser" firstAttribute="leading" secondItem="safeAreaProfile" secondAttribute="leading" constant="16" id="lCardPU"/>
+                            <constraint firstItem="cardSettings" firstAttribute="leading" secondItem="safeAreaProfile" secondAttribute="leading" constant="16" id="lCardSet"/>
+                            <constraint firstItem="cardTips" firstAttribute="leading" secondItem="safeAreaProfile" secondAttribute="leading" constant="16" id="lCardTips"/>
+                            <constraint firstItem="btnReset" firstAttribute="leading" secondItem="safeAreaProfile" secondAttribute="leading" constant="16" id="lReset"/>
+                            <constraint firstItem="btnViewBadges" firstAttribute="leading" secondItem="safeAreaProfile" secondAttribute="leading" constant="16" id="lViewBadges"/>
+                            <constraint firstItem="safeAreaProfile" firstAttribute="trailing" secondItem="cardProfStats" secondAttribute="trailing" constant="16" id="rCardPS"/>
+                            <constraint firstItem="safeAreaProfile" firstAttribute="trailing" secondItem="cardProfUser" secondAttribute="trailing" constant="16" id="rCardPU"/>
+                            <constraint firstItem="safeAreaProfile" firstAttribute="trailing" secondItem="cardSettings" secondAttribute="trailing" constant="16" id="rCardSet"/>
+                            <constraint firstItem="safeAreaProfile" firstAttribute="trailing" secondItem="cardTips" secondAttribute="trailing" constant="16" id="rCardTips"/>
+                            <constraint firstItem="safeAreaProfile" firstAttribute="trailing" secondItem="btnReset" secondAttribute="trailing" constant="16" id="rReset"/>
+                            <constraint firstItem="safeAreaProfile" firstAttribute="trailing" secondItem="btnViewBadges" secondAttribute="trailing" constant="16" id="rViewBadges"/>
+                            <constraint firstItem="cardProfStats" firstAttribute="top" secondItem="cardProfUser" secondAttribute="bottom" constant="12" id="tCardPS"/>
+                            <constraint firstItem="cardProfUser" firstAttribute="top" secondItem="safeAreaProfile" secondAttribute="top" constant="16" id="tCardPU"/>
+                            <constraint firstItem="cardSettings" firstAttribute="top" secondItem="cardProfStats" secondAttribute="bottom" constant="12" id="tCardSet"/>
+                            <constraint firstItem="cardTips" firstAttribute="top" secondItem="cardSettings" secondAttribute="bottom" constant="12" id="tCardTips"/>
+                            <constraint firstItem="btnReset" firstAttribute="top" secondItem="btnViewBadges" secondAttribute="bottom" constant="12" id="tReset"/>
+                            <constraint firstItem="btnViewBadges" firstAttribute="top" secondItem="cardTips" secondAttribute="bottom" constant="16" id="tViewBadges"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Profile &amp; Settings" id="navItemProfile"/>
+                    <connections>
+                        <outlet property="badgesCountLabel" destination="lblStatSav" id="outStatSav"/>
+                        <outlet property="challengesCompletedLabel" destination="lblStatChal" id="outStatChal"/>
+                        <outlet property="emailLabel" destination="lblProfEmail" id="outProfEmail"/>
+                        <outlet property="financialTipTextView" destination="txtViewTip" id="outViewTip"/>
+                        <outlet property="levelValueLabel" destination="lblStatLevel" id="outStatLev"/>
+                        <outlet property="notificationStatusLabel" destination="lblSwitch" id="outLblSwitch"/>
+                        <outlet property="notificationSwitch" destination="switchNotify" id="outSwitchNotify"/>
+                        <outlet property="profileCardView" destination="cardProfUser" id="outCardPU"/>
+                        <outlet property="refreshTipButton" destination="btnNextTip" id="outNextTipBtn"/>
+                        <outlet property="resetProgressButton" destination="btnReset" id="outResetBtn"/>
+                        <outlet property="settingsCardView" destination="cardSettings" id="outCardSet"/>
+                        <outlet property="statsCardView" destination="cardProfStats" id="outCardPS"/>
+                        <outlet property="tipsCardView" destination="cardTips" id="outCardTips"/>
+                        <outlet property="usernameLabel" destination="lblProfUser" id="outProfUser"/>
+                        <outlet property="viewBadgesButton" destination="btnViewBadges" id="outViewBadgesBtn"/>
+                        <outlet property="xpValueLabel" destination="lblStatXP" id="outStatXP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="firstRespProfile" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3200" y="2000"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="banknote" width="128" height="128"/>
+        <image name="banknote.fill" width="128" height="128"/>
+        <image name="dollarsign.circle" width="128" height="128"/>
+        <image name="dollarsign.circle.fill" width="128" height="128"/>
+        <image name="gamecontroller" width="128" height="128"/>
+        <image name="gamecontroller.fill" width="128" height="128"/>
+        <image name="house" width="128" height="128"/>
+        <image name="house.fill" width="128" height="128"/>
+        <image name="person.crop.circle" width="128" height="128"/>
+        <image name="person.crop.circle.fill" width="128" height="128"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.2196078431372549" blue="0.23529411764705882" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
